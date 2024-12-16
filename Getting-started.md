@@ -53,7 +53,7 @@ It usually makes animating elements easier when transform properties get applied
 
 HTML Animator uses keyframes for animations and the steps below show how to create your first animation.
 
-Load the getting started example scene
+[Load the getting started example scene](https://html-animator.github.io/?sceneUrl=%2Fexamples%2Fdriving.svg)
 
 #### Animate wheels
 
