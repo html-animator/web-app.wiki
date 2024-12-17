@@ -1,14 +1,12 @@
-## Getting started
-
 HTML Animator allows the animation of HTML files, HTML files with SVG elements or plain SVG files.
 
-### Prepare scene
+# Prepare scene
 
 If an HTML or SVG file gets well prepared, animating it will be much easier. Prepare your scene files in an HTML or SVG editing app or in a plain text editor.
 
 Preparing includes the following:
 
-#### Set IDs
+## Set IDs
 
 HTML Animator allows to define animation targets flexible via CSS selector strings. But usually it helps to define and reference element IDs.
 
@@ -19,7 +17,7 @@ HTML Animator allows to define animation targets flexible via CSS selector strin
 <g id="rear-wheel"></g>
 ```
 
-#### Group elements
+## Group elements
 
 Group elements hierachially that get animated together. Use div in HTML or g in SVG.
 
@@ -32,7 +30,7 @@ Group elements hierachially that get animated together. Use div in HTML or g in 
 </g>
 ```
 
-#### Define transform origins
+## Define transform origins
 
 If an element's transform property gets animated, depending on the the transform type, the transform origin needs to be set accordingly.
 
@@ -45,17 +43,17 @@ If an element's transform property gets animated, depending on the the transform
 </g>
 ```
 
-#### Apply transforms
+## Apply transforms
 
 It usually makes animating elements easier when transform properties get applied (i.e. final values get computed and the transform property gets removed afterwards) to the underlying data like path definitions.
 
-### Animate example scene
+# Animate example scene
 
 HTML Animator uses keyframes for animations and the steps below show how to create your first animation.
 
 [Load the getting started example scene](https://html-animator.github.io/?sceneUrl=%2Fexamples%2Fdriving.svg)
 
-#### Animate wheels
+## Animate wheels
 
 1. Select "Animation" ➔ "Add keyframe animation"
 2. Enter animation targets as CSS selector string "#front-wheel, #rear-wheel"
@@ -66,7 +64,7 @@ HTML Animator uses keyframes for animations and the steps below show how to crea
 7. Select "Add"
 8. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-play.png) to play the animation
 
-#### Animate car bouncing
+## Animate car bouncing
 
 1. Select "car" in the scene element tree in the left panel
 2. Click "Add animation" in the right panel
@@ -81,7 +79,7 @@ HTML Animator uses keyframes for animations and the steps below show how to crea
 11. Select "Add"
 12. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-play.png) to play the animation
 
-#### Animate hills and road
+## Animate hills and road
 
 1. Select "Animation" ➔ "Add keyframe animation"
 2. Enter animation targets as CSS selector string "#hills, #road"
@@ -93,7 +91,7 @@ HTML Animator uses keyframes for animations and the steps below show how to crea
 8. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-play.png) to play the animation
 9. Click on ![Repeat OFF Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-repeat-off.png)/![Repeat ON Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-repeat-on.png) to enable/disable repeating the animation
 
-### Export animation
+# Export animation
 
 1. Select "Animation" ➔ "Properties..."
 2. Adjust animation properties (e.g. how it gets started or if it should loop)
@@ -101,14 +99,14 @@ HTML Animator uses keyframes for animations and the steps below show how to crea
 4. Set export file type (only applies to SVG scenes)
 5. Select "Copy to clipboard" or "Export..." to export your animation as a file
 
-### Animate your own scene
+# Animate your own scene
 
 Now you have an idea how HTML Animator works and you can go ahead an animate your own scene.
 
 1. Launch the HTML Animator app
 2. Select "File" ➔ "Load scene..." to load your prepared scene
 
-#### Animate a property
+## Animate a property
 
 1. Select "Animation" ➔ "Add keyframe animation"
 2. Enter animation targets as CSS selector string
