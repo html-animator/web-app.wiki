@@ -62,22 +62,22 @@ HTML Animator uses keyframes for animations and the steps below show how to crea
 5. Enter value 0 for the first keyframe at time 0
 6. Enter value 720 for the second keyframe at time 1000
 7. Select "Add"
-8. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-play.png) to play the animation
+8. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-play.png) to play the animation
 
 ## Animate car bouncing
 
 1. Select "car" in the scene element tree in the left panel
 2. Click "Add animation" in the right panel
 3. Select type "Keyframe", select or enter proprty "translateY" and click "Add"
-4. Click on ![Easing Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-easing.png) and select the easing function "easeOutBounce"
+4. Click on ![Easing Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-easing.png) and select the easing function "easeOutBounce"
 5. Enter value 0 for the first keyframe at time 0
 6. Enter value -2 for the second keyframe and change the time to 50
-7. Click on ![Menu Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-menu.png) in the row of the second keyframe and select "Insert keyframe below"
+7. Click on ![Menu Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-menu.png) in the row of the second keyframe and select "Insert keyframe below"
 8. Enter value 0 for the third keyframe and change the time to 100
 9. These three keyframes are automatically grouped - click  to open the group settings
 10. Enter iterations "10" and click "Apply"
 11. Select "Add"
-12. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-play.png) to play the animation
+12. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-play.png) to play the animation
 
 ## Animate hills and road
 
@@ -88,8 +88,8 @@ HTML Animator uses keyframes for animations and the steps below show how to crea
 5. Enter value 0 for the first keyframe at time 0
 6. Enter value -1280 for the second keyframe at time 1000
 7. Select "Add"
-8. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-play.png) to play the animation
-9. Click on ![Repeat OFF Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-repeat-off.png)/![Repeat ON Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-repeat-on.png) to enable/disable repeating the animation
+8. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-play.png) to play the animation
+9. Click on ![Repeat OFF Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-repeat-off.png)/![Repeat ON Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-repeat-on.png) to enable/disable repeating the animation
 
 # Export animation
 
@@ -114,4 +114,4 @@ Now you have an idea how HTML Animator works and you can go ahead an animate you
 4. Select or enter a property
 5. Modify the two default keyframes and add additional keyframes if your animation requires them
 6. Select "Add"
-7. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/public/documentation/icon-play.png) to play the animation
+7. Click on ![Play Icon](https://github.com/html-animator/html-animator/blob/main/documentation/icon-play.png) to play the animation
